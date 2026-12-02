@@ -10,7 +10,7 @@ declare(strict_types=1);
  * @license LGPL-3.0-or-later
  */
 
-namespace Contao\CoreBundle\Tests\Fixtures\Twig;
+namespace Contao\CoreBundle\Fixtures\Twig;
 
 #[\AllowDynamicProperties]
 class ParentClassWithMembersStub

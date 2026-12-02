@@ -10,11 +10,10 @@ declare(strict_types=1);
  * @license LGPL-3.0-or-later
  */
 
-namespace Contao\CoreBundle\Tests\Fixtures;
+namespace Contao\CoreBundle\Fixtures\Enum;
 
-class ClassWithMethod
+enum IntBackedEnum: int
 {
-    public function someMethod(): void
-    {
-    }
+    case optionA = 13;
+    case optionB = 42;
 }

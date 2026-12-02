@@ -10,7 +10,7 @@ declare(strict_types=1);
  * @license LGPL-3.0-or-later
  */
 
-namespace Contao\CoreBundle\Tests\Fixtures\Filesystem;
+namespace Contao\CoreBundle\Fixtures\Filesystem;
 
 use Contao\CoreBundle\DependencyInjection\Filesystem\ConfigureFilesystemInterface;
 use Symfony\Component\DependencyInjection\Extension\ExtensionInterface;

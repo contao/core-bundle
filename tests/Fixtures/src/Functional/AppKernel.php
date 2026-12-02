@@ -10,7 +10,7 @@ declare(strict_types=1);
  * @license LGPL-3.0-or-later
  */
 
-namespace Contao\CoreBundle\Tests\Functional\app;
+namespace Contao\CoreBundle\Fixtures\Functional;
 
 use Contao\CoreBundle\ContaoCoreBundle;
 use Contao\NewsBundle\ContaoNewsBundle;
@@ -55,7 +55,7 @@ class AppKernel extends Kernel
 
     public function getProjectDir(): string
     {
-        return \dirname(__DIR__, 3).'/var';
+        return \dirname(__DIR__, 4).'/var';
     }
 
     public function getCacheDir(): string
@@ -70,7 +70,7 @@ class AppKernel extends Kernel
 
     public function registerContainerConfiguration(LoaderInterface $loader): void
     {
-        $loader->load(__DIR__.'/config/config_'.$this->environment.'.yaml');
+        $loader->load(\dirname(__DIR__, 2).'/functional/config/config_'.$this->environment.'.yaml');
     }
 
     protected function build(ContainerBuilder $container): void
